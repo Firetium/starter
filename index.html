@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+
+<html lang="zh-CN">
+
+<head>
+
+  <meta charset="UTF-8">
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>New Tab</title>
+
+  <link rel="stylesheet" href="style.css">
+
+</head>
+
+
+
+<body>
+
+  <img id="bgImage" alt="Bing Wallpaper">
+
+  <div id="bgOverlay"></div>
+
+
+
+  <div class="time-box">
+
+	<div class="time" id="time">00:00</div>
+
+	<div class="date" id="date">星期一 2026年1月1日</div>
+
+  </div>
+
+
+
+  <div class="search-container">
+
+	<input 
+
+	  type="text" 
+
+	  class="search-bar" 
+
+	  placeholder="在 Bing 上搜索"
+
+	  id="searchInput"
+
+	>
+
+  </div>
+
+
+
+  <div class="shortcuts">
+
+	<div class="shortcut-item" onclick="window.open('https://www.bing.com','_blank')">
+
+	  <div class="icon-wrap">
+
+		<img src="https://www.bing.com/favicon.ico" alt="Bing">
+
+	  </div>
+
+	  <div class="shortcut-label">Bing</div>
+
+	</div>
+
+
+
+	<div class="shortcut-item" onclick="window.open('https://www.youtube.com','_blank')">
+
+	  <div class="icon-wrap">
+
+		<img src="https://upload.wikimedia.org/wikipedia/commons/0/09/YouTube_full-color_icon_%282017%29.svg" alt="YouTube">
+
+	  </div>
+
+	  <div class="shortcut-label">YouTube</div>
+
+	</div>
+
+
+
+	<div class="shortcut-item" onclick="window.open('https://github.com','_blank')">
+
+	  <div class="icon-wrap">
+
+		<img src="https://upload.wikimedia.org/wikipedia/commons/9/91/Octicons-mark-github.svg" alt="GitHub">
+
+	  </div>
+
+	  <div class="shortcut-label">GitHub</div>
+
+	</div>
+
+
+
+	<div class="shortcut-item" onclick="window.open('https://firetium.github.io','_blank')">
+
+	  <div class="icon-wrap">
+
+		<img src="https://edgeoneimg.cdn.sn/i/69be8516905b5_1774093590.webp" alt="Firetium">
+
+	  </div>
+
+	  <div class="shortcut-label">Firetium</div>
+
+	</div>
+
+  </div>
+
+
+
+<script src="script.js"></script>
+
+</body>
+
+</html>
